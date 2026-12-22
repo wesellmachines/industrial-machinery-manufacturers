@@ -118,9 +118,15 @@ python scripts/check_urls.py --workers 4
 
 ## WeSellMachines Open-Source Ecosystem
 
-- [`wesellmachines/wesellmachines-mcp`](https://github.com/wesellmachines/wesellmachines-mcp) — MCP server for querying live used industrial machinery listings from AI agents
-- [`wesellmachines/used-machinery-taxonomy`](https://github.com/wesellmachines/used-machinery-taxonomy) — Multilingual machinery category taxonomy (33 languages) with HS/CN/UNSPSC codes
-- [`wesellmachines/industrial-machinery-manufacturers`](https://github.com/wesellmachines/industrial-machinery-manufacturers) — This repository
+| Repository | Purpose |
+|---|---|
+| [`wesellmachines/wesellmachines-mcp`](https://github.com/wesellmachines/wesellmachines-mcp) | Installable MCP server & CLI for querying live inventory & submitting RFQs |
+| [`wesellmachines/used-machinery-taxonomy`](https://github.com/wesellmachines/used-machinery-taxonomy) | 33-language taxonomy of 318 machinery categories mapped to HS 2022, EU CN 2026 & UNSPSC v26 |
+| **`wesellmachines/industrial-machinery-manufacturers`** | **This repository** — open directory of 362 global OEMs across 16 sectors with verified WSM links |
+| [`wesellmachines/used-machinery-inspection-checklists`](https://github.com/wesellmachines/used-machinery-inspection-checklists) | Engineering pre-purchase inspection checklists & interactive PDF web app ([GitHub Pages](https://wesellmachines.github.io/used-machinery-inspection-checklists/)) |
+| [`wesellmachines/european-used-machinery-price-index`](https://github.com/wesellmachines/european-used-machinery-price-index) | Quarterly anonymized European pricing, depreciation & liquidity benchmarks (SVG charts, CSV, JSON) |
+| [`Spartacus-Machinery/a2machine-agent`](https://github.com/Spartacus-Machinery/a2machine-agent) | Multi-protocol agent manifests (**A2A v1.0**, **MCP Streamable HTTP**, **OpenAPI 3.1**, **Poppy 1.0**) |
+
 - Live marketplace & brand index: [www.wesellmachines.com/brands/](https://www.wesellmachines.com/brands/)
 
 ---
