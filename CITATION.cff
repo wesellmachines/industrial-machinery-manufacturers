@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Industrial Machinery Manufacturers Directory: Open OEM Dataset for Secondary Machinery Markets"
+message: "If you use this dataset in research, valuation models, ERP/catalog systems, or AI agents, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Białczyk"
+    given-names: "Marcin"
+    affiliation: "WeSellMachines.com (Spartacus Machinery Sp. z o.o.)"
+    website: "https://www.wesellmachines.com/marcin-bialczyk/"
+  - name: "WeSellMachines.com"
+    website: "https://www.wesellmachines.com/"
+    email: "info@wesellmachines.com"
+repository-code: "https://github.com/wesellmachines/industrial-machinery-manufacturers"
+url: "https://www.wesellmachines.com/brands/"
+abstract: >-
+  An open, machine-readable directory of industrial machinery OEMs covering
+  woodworking, sawmilling, CNC metalworking, sheet metal, welding, plastics,
+  printing & packaging, construction, material handling, robotics, compressors,
+  and food processing. Includes country of origin, founding year, corporate status,
+  parent group, flagship machine series, official websites, and verified deep
+  links to live secondary-market inventory on WeSellMachines.com.
+keywords:
+  - industrial-machinery
+  - manufacturers
+  - oem
+  - used-machinery
+  - woodworking-machinery
+  - metalworking-machinery
+  - cnc
+  - open-data
+  - secondary-market
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-23"

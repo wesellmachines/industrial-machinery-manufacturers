@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/wesellmachines/industrial-machinery-manufacturers/blob/main/schema/manufacturers.schema.json",
+  "title": "Industrial Machinery Manufacturers Dataset",
+  "type": "object",
+  "required": ["metadata", "manufacturers"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["name", "version", "license", "generated_at", "total_manufacturers", "segments", "sources"],
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "license": { "const": "CC-BY-4.0" },
+        "generated_at": { "type": "string" },
+        "total_manufacturers": { "type": "integer", "minimum": 300 },
+        "wsm_verified_urls": { "type": "integer", "minimum": 1 },
+        "supplemental_oems": { "type": "integer", "minimum": 0 },
+        "segments": { "type": "object" },
+        "sources": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "manufacturers": {
+      "type": "array",
+      "minItems": 300,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "brand_name",
+          "slug",
+          "country",
+          "founded",
+          "status",
+          "parent_group",
+          "segment",
+          "flagship_series",
+          "website",
+          "used_stock_reference",
+          "wsm_url",
+          "wsm_active_listings",
+          "source",
+          "confidence"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "brand_name": { "type": "string", "minLength": 1 },
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "country": {
+            "oneOf": [
+              { "type": "string", "pattern": "^[A-Z]{2}$" },
+              { "type": "null" }
+            ]
+          },
+          "founded": {
+            "oneOf": [
+              { "type": "integer", "minimum": 1600, "maximum": 2026 },
+              { "type": "null" }
+            ]
+          },
+          "status": { "enum": ["active", "acquired", "defunct", "unknown"] },
+          "parent_group": {
+            "oneOf": [
+              { "type": "string", "minLength": 1 },
+              { "type": "null" }
+            ]
+          },
+          "segment": {
+            "enum": [
+              "Woodworking & Panel",
+              "Sawmilling & Primary Wood",
+              "CNC Metalworking",
+              "Sheet Metal & Laser",
+              "Welding & Cutting",
+              "Plastics & Rubber",
+              "Printing & Packaging",
+              "Construction & Earthmoving",
+              "Material Handling & Lifting",
+              "Robotics & Automation",
+              "Compressors & Energy",
+              "Food & Beverage Processing",
+              "Electronics & PCB",
+              "Surface Finishing & Dust Extraction",
+              "Hydraulics & Pumps",
+              "Other Industrial"
+            ]
+          },
+          "flagship_series": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "website": {
+            "oneOf": [
+              { "type": "string", "pattern": "^https?://" },
+              { "type": "null" }
+            ]
+          },
+          "used_stock_reference": { "type": "string" },
+          "wsm_url": {
+            "oneOf": [
+              { "type": "string", "pattern": "^https://www\\.wesellmachines\\.com/brands/.+/$" },
+              { "type": "null" }
+            ]
+          },
+          "wsm_active_listings": { "type": "integer", "minimum": 0 },
+          "wsm_categories": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "source": { "enum": ["wsm_live", "supplemental_global"] },
+          "confidence": { "enum": ["high", "medium", "low"] }
+        }
+      }
+    }
+  }
+}

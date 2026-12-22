@@ -1,0 +1,44 @@
+name: Validate Manufacturers Dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validation dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Verify derived CSV and Markdown docs are in sync
+        run: |
+          python scripts/build_formats.py
+          git diff --exit-code data/ docs/
+
+      - name: Run dataset validation suite
+        run: pytest -v
+
+  check-links:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify live WeSellMachines.com brand deep links (HTTP 200)
+        run: python scripts/check_urls.py --workers 4

@@ -1,0 +1,36 @@
+# Printing & Packaging
+
+[← Back to Directory Index](./index.md) · **30** manufacturers · [JSON](../data/manufacturers.json) · [CSV](../data/manufacturers.csv)
+
+| Brand | Country | Founded | Status | Parent Group | Flagship Series | Used Stock Reference | Links |
+|---|---|---:|---|---|---|---|---|
+| **MBO** | DE | 1965 | acquired | Komori Corporation | K8, K70, T800, B30 | B1 combination and buckle paper folding machines with pile or continuous feeders | [Website](https://www.mbo-pps.com) · [WSM (4)](https://www.wesellmachines.com/brands/MBO/) |
+| **Crathern & Smith** | US | 1983 | defunct | — | — | Rigid setup paper box wrappers, gluers, spotters, and board laminators | [WSM (2)](https://www.wesellmachines.com/brands/Crathern%20%26%20Smith/) |
+| **KBA** | DE | 1817 | active | Koenig & Bauer AG | Rapida, Commander, Genius, MetalStar | Multi-color sheetfed and web offset printing presses for commercial and packaging | [Website](https://www.koenig-bauer.com) · [WSM (2)](https://www.wesellmachines.com/brands/KBA/) |
+| **Bali Paper Machinery** | — | — | unknown | — | ATE-20 | Used corrugated cardboard slitter scorers and carton converting equipment | [WSM (1)](https://www.wesellmachines.com/brands/Bali%20Paper%20Machinery/) |
+| **Chronos BTH** | NL | 1881 | acquired | Premier Tech | FIBC, FFS, SpeedAC | Used automated bagging lines, gross weighers, and palletizing systems | [Website](https://www.ptchronos.com) · [WSM (1)](https://www.wesellmachines.com/brands/Chronos%20BTH/) |
+| **DESTA** | IT | 1990 | acquired | Fidia Macchine Grafiche | BAS-STB, BAS-FSA, D/60, D/11 | Post-press signature stackers, sheet presses, and recto-verso creasing-folding machines. | [Website](https://www.fidiagraf.com) · [WSM (1)](https://www.wesellmachines.com/brands/DESTA/) |
+| **Digi** | JP | 1925 | active | Teraoka Seiko | AW-5600, HI-700, SM-6000, LI-560 | Industrial checkweighers, automatic weigh-price labelers, and stretch wrappers. | [Website](https://www.digisystem.com) · [WSM (1)](https://www.wesellmachines.com/brands/Digi/) |
+| **Duplo** | JP | 1951 | active | — | DC-646, DC-648, DBM-700, iSaddle | Used bookletmakers, collators, slitter-cutter-creasers, and print finishing lines | [Website](https://www.duplo.com) · [WSM (1)](https://www.wesellmachines.com/brands/Duplo/) |
+| **Erregi** | IT | 1998 | active | — | — | Automatic and semi-automatic shrink-wrapping tunnels and packaging machines. | [Website](https://www.erregimac.it) · [WSM (1)](https://www.wesellmachines.com/brands/Erregi/) |
+| **FOCUS Label Machinery** | GB | 1981 | active | — | Profiflex, e-Flex, Centraflex, d-Flex | Narrow-web flexographic and digital label printing presses. | [Website](https://www.focuslabel.com) · [WSM (1)](https://www.wesellmachines.com/brands/FOCUS%20Label%20Machinery/) |
+| **Grafmasz** | PL | — | active | — | — | Bookbinding machines, paper guillotines, and print finishing equipment. | [Website](https://grafmasz.pl) · [WSM (1)](https://www.wesellmachines.com/brands/Grafmasz/) |
+| **Heidelberg** | DE | 1850 | active | — | Speedmaster, GTO, Gallus, Stahlfolder | Used sheetfed offset presses, folding machines, and print finishing systems | [Website](https://www.heidelberg.com) · [WSM (1)](https://www.wesellmachines.com/brands/Heidelberg/) |
+| **Horizon** | JP | 1946 | active | — | BQ, StitchLiner, AFC, VAC | Used perfect binders, bookletmakers, folding machines, and paper collators | [Website](https://www.horizon.co.jp) · [WSM (1)](https://www.wesellmachines.com/brands/Horizon/) |
+| **Joinpack** | TW | 1973 | active | Jia-In Industry | ES-102, A-88, A-99 | Automatic and semi-automatic PP/PET strapping machines and carton sealers. | [Website](https://www.joinpack.com) · [WSM (1)](https://www.wesellmachines.com/brands/Joinpack/) |
+| **Linx** | GB | 1987 | acquired | Danaher Corporation | 8900, 7900, CJ400 | Used continuous inkjet printers, laser coders, and industrial marking systems | [Website](https://www.linxglobal.com) · [WSM (1)](https://www.wesellmachines.com/brands/Linx/) |
+| **Loretta** | CN | 2003 | active | — | CTL-SS, CATL, ED, LDSG | Used thermal print laminators, platen die-cutters, and UV coaters | [WSM (1)](https://www.wesellmachines.com/brands/Loretta/) |
+| **Mamata Machinery** | IN | 1979 | active | — | — | Used Indian plastic bag-making, pouch-making, and film packaging machines | [Website](https://www.mamata.com) · [WSM (1)](https://www.wesellmachines.com/brands/Mamata%20Machinery/) |
+| **MiniPack Torre** | IT | 1982 | active | — | FM, Replay, Pratika, MVS | Used Italian shrink-wrap chamber machines, L-sealers, and vacuum packagers | [Website](https://www.minipack-torre.it) · [WSM (1)](https://www.wesellmachines.com/brands/MiniPack%20Torre/) |
+| **Nagel** | DE | 1920 | acquired | Hang GmbH | Foldnak, Citoborma | Used German bookletmakers, saddle stitchers, and multi-spindle paper drills | [WSM (1)](https://www.wesellmachines.com/brands/Nagel/) |
+| **P.E. Labellers** | IT | 1974 | acquired | ProMach | — | Used Italian rotary and modular automatic bottle labeling machines | [Website](https://www.pelabellers.com) · [WSM (1)](https://www.wesellmachines.com/brands/P.E.%20Labellers/) |
+| **Radpak** | PL | 1991 | active | — | — | Used Polish vertical form-fill-seal baggers, cartoners, and packaging lines | [Website](https://radpak.com) · [WSM (1)](https://www.wesellmachines.com/brands/Radpak/) |
+| **Robak** | PL | 1996 | active | — | ANM, ANP, ZR, LPB | Used Polish automatic bottle fillers, cappers, and liquid packaging lines | [Website](https://robak.konin.pl) · [WSM (1)](https://www.wesellmachines.com/brands/Robak/) |
+| **ROLLER** | — | — | unknown | — | — | Used rotary and flexographic label or packaging printing presses | [WSM (1)](https://www.wesellmachines.com/brands/ROLLER/) |
+| **Ryobi** | JP | 1943 | active | — | — | Used Japanese sheet-fed offset printing presses and finishing equipment | [Website](https://www.ryobi-group.co.jp) · [WSM (1)](https://www.wesellmachines.com/brands/Ryobi/) |
+| **Tecnovac** | IT | 1988 | active | — | Shark S, Shark M, Shark L, Olympia | Used Italian thermoforming packaging machines, traysealers, and vacuum sealers | [Website](https://www.tecnovac.com) · [WSM (1)](https://www.wesellmachines.com/brands/Tecnovac/) |
+| **Bobst** | CH | 1890 | active | Bobst Group SA | NOVACUT, EXPERTFOLD, MASTERFOIL | Die-cutters, folder-gluers, flexo and gravure presses | [Website](https://www.bobst.com) |
+| **IMA Group** | IT | 1961 | active | IMA S.p.A. | C24, Adapta, Safe | Pharmaceutical capsule fillers, blister lines, tea bagging | [Website](https://www.ima.it) |
+| **manroland** | DE | 1871 | active | manroland sheetfed GmbH (Langley Holdings) | ROLAND 700, ROLAND 900, ROLAND 500 | Large-format sheetfed offset printing presses | [Website](https://www.manrolandsheetfed.com) |
+| **Müller Martini** | CH | 1946 | active | Müller Martini Holding AG | Prinova, Alegro, Vareo PRO | Saddle stitchers, perfect binders, hardcover lines | [Website](https://www.mullermartini.com) |
+| **Syntegon** | DE | 1969 | active | CVC Capital Partners (formerly Bosch Packaging) | Pack 403, Sigpack, SVE 2520 | Pharma and food packaging machines, flow wrappers, VFFS | [Website](https://www.syntegon.com) |
